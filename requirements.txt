@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+jinja2
+selenium
+requests
+beautifulsoup4
+python-multipart
+webdriver-manager 
+yt-dlp
