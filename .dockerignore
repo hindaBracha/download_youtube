@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__/
+*.pyc
+project_downloads/
+*.zip
+*.log
+linkedin_cookies.json
